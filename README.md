@@ -121,13 +121,15 @@ The live demo script and its fallback plan are in [`demo/demo-script.md`](demo/d
 | Security | [threat model](docs/security/threat-model.md), [AI assistant security](docs/security/ai-assistant-security.md), [security audit](docs/security/security-audit-2026-11.md) |
 | Machine learning | [fraud models](docs/ml/fraud-models.md), [evaluation report](docs/ml/model-evaluation-report-v1.md), [model cards](docs/ml/model-cards.md) |
 | Testing | [test strategy and report](docs/testing/test-strategy-and-report.md), [E2E](docs/testing/e2e.md) |
-| Operations | [deployment guide](docs/operations/deployment-guide.md), [support guide](docs/operations/support-guide.md), [runbook](docs/operations/runbook.md) |
+| Operations | [new-machine setup and project status](docs/operations/new-machine-setup.md), [deployment guide](docs/operations/deployment-guide.md), [support guide](docs/operations/support-guide.md), [runbook](docs/operations/runbook.md) |
 | Using Finora | [user manual](docs/user-manual/README.md), [setup guide](docs/SETUP_GUIDE.md) |
 | Contributing | [CONTRIBUTING.md](CONTRIBUTING.md), [AGENTS.md](AGENTS.md) (engineering rules for people and AI assistants) |
 
 ## Releases
 
-The latest release is **[v1.2.2](https://github.com/rachitst/pbip/releases/tag/v1.2.2)** (21 November 2026): v1.2's
+The latest and final release is **[v1.2.3](https://github.com/rachitst/pbip/releases/tag/v1.2.3)** (1 December 2026):
+the project's final release, v1.2.2's code (21 November 2026) with the full walkthrough video and the final
+presentation attached. That is v1.2's
 product renamed **Finora** with a redesigned web app and a landing page, on top of v1.1.4's deploys
 that replace the API rolling, so it keeps answering (v1.1.3, with v1.1.4's fix for a retired replica's address), on
 top of v1.1.2's staging over HTTPS, the trained models on the
