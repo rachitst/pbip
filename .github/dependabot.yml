@@ -1,4 +1,7 @@
 version: 2
+# Project complete (2026-12-01): version updates are paused with `open-pull-requests-limit: 0` on every
+# ecosystem. Security updates are unaffected (they have their own limit) and stay enabled in the repo
+# settings, so a vulnerable dependency still gets a fix PR.
 # Weekly. Minor and patch version updates are grouped per ecosystem; majors come one PR each so they
 # can be judged separately. `applies-to: version-updates` keeps SECURITY updates out of the groups:
 # each security fix arrives as its own PR and can be merged without waiting for the weekly batch.
@@ -6,6 +9,7 @@ updates:
   - package-ecosystem: github-actions
     directory: /
     schedule: { interval: weekly }
+    open-pull-requests-limit: 0
     labels: [type:chore, area:infra]
     groups:
       actions-minor-patch:
@@ -15,6 +19,7 @@ updates:
   - package-ecosystem: uv
     directory: /
     schedule: { interval: weekly }
+    open-pull-requests-limit: 0
     labels: [type:chore, area:api]
     ignore:
       # statsforecast (TASK-050/043 forecasting) pins pandas<3.0.0 up to its latest release (2.1.1), so
@@ -28,6 +33,7 @@ updates:
   - package-ecosystem: npm
     directory: /apps/web
     schedule: { interval: weekly }
+    open-pull-requests-limit: 0
     labels: [type:chore, area:web]
     groups:
       web-minor-patch:
@@ -40,6 +46,7 @@ updates:
   - package-ecosystem: docker
     directory: /apps/api
     schedule: { interval: weekly }
+    open-pull-requests-limit: 0
     labels: [type:chore, area:infra]
     groups:
       api-image-minor-patch:
@@ -53,6 +60,7 @@ updates:
   - package-ecosystem: docker
     directory: /apps/web
     schedule: { interval: weekly }
+    open-pull-requests-limit: 0
     labels: [type:chore, area:infra]
     groups:
       web-image-minor-patch:
