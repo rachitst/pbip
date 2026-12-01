@@ -89,6 +89,7 @@ rules and the [blueprint](PROJECT_BLUEPRINT.md) for intent.
 | [Contributing](../CONTRIBUTING.md) | Branches, commits, pull requests, review and merge |
 | [AGENTS.md](../AGENTS.md) | Binding engineering rules for people and AI coding assistants |
 | [Changelog](../CHANGELOG.md) | Every release and what changed |
+| [Final presentation](presentation/PBIP-Final-Presentation.pptx) | The final project presentation deck (PowerPoint) |
 | [Release notes](release/) | One file per release; the latest is [v1.0.2](release/v1.0.2.md) |
 | [Team execution plan](TEAM_EXECUTION_PLAN.md) | Owners, dates and status of every task |
 | [Backlog](backlog/) | Tasks with acceptance criteria and definitions of done |
