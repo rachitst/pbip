@@ -14,7 +14,8 @@ repos:
       - id: check-merge-conflict
       - id: check-added-large-files
         args: [--maxkb=500]
-        exclude: ^uv\.lock$|^apps/web/package-lock\.json$
+        # The final presentation deck (~1 MB) is a deliberate one-off binary; nothing else is exempt.
+        exclude: ^uv\.lock$|^apps/web/package-lock\.json$|^docs/presentation/PBIP-Final-Presentation\.pptx$
       - id: detect-private-key
       - id: mixed-line-ending
         args: [--fix=lf]
