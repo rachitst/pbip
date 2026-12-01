@@ -64,6 +64,7 @@ rules and the [blueprint](PROJECT_BLUEPRINT.md) for intent.
 
 | Document | What it covers |
 |---|---|
+| [New-machine setup and project status](operations/new-machine-setup.md) | Running PBIP locally from scratch, the project's final state, rules for agents, where the key documents are |
 | [Deployment guide](operations/deployment-guide.md) | Entry point: prerequisites, release tag to staging, rollback, the model files |
 | [Support guide](operations/support-guide.md) | L1 and L2 triage, common issues with diagnosis and fix, escalation, where logs and dashboards are |
 | [Runbook](operations/runbook.md) | Deploy, roll back, secret rotation, backup and restore, incident playbooks |

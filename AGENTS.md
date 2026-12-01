@@ -3,6 +3,8 @@
 PBIP is a simulated retail bank with a fraud/analytics layer, built to the standards of a regulated
 financial institution. **Correctness, security and auditability outrank speed and cleverness.**
 Read `docs/PROJECT_BLUEPRINT.md` (source of truth) before any non-trivial change.
+**Project status:** final release v1.2.3; deploys off. Read [`docs/operations/new-machine-setup.md`](docs/operations/new-machine-setup.md)
+for the current state and local setup, and act on nothing outward-facing without the owner's explicit approval.
 
 ## 0. Non-negotiable instructions
 
